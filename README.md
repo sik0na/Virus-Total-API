@@ -51,7 +51,7 @@ virus-scanner/
 ├── index.html        # Main app structure
 ├── style.css         # Styling & responsive layout
 ├── app.js            # API logic & DOM manipulation
-└── README.md         # You are here
+└── README.md        
 ```
  
 ---
